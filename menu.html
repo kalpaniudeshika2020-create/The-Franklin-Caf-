@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu | The Franklin Café</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .menu-nav {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            flex-wrap: wrap;
+            margin-bottom: 4rem;
+        }
+        .menu-tab {
+            background: transparent;
+            border: 1px solid var(--accent-gold);
+            color: var(--text-main);
+            padding: 0.5rem 1.5rem;
+            border-radius: 30px;
+            cursor: pointer;
+            transition: var(--transition);
+            font-family: var(--font-body);
+            font-weight: 500;
+        }
+        .menu-tab.active, .menu-tab:hover {
+            background: var(--accent-gold);
+            color: var(--bg-dark);
+        }
+
+        .menu-section {
+            display: none;
+            animation: fadeIn 0.5s ease-in-out;
+        }
+        .menu-section.active {
+            display: block;
+        }
+
+        .menu-items {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+        }
+        @media (max-width: 768px) {
+            .menu-items {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .menu-item {
+            border-bottom: 1px dashed rgba(255,255,255,0.1);
+            padding-bottom: 1.5rem;
+        }
+        .menu-item-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 0.5rem;
+        }
+        .menu-item-title {
+            font-family: var(--font-heading);
+            font-size: 1.4rem;
+            font-weight: 600;
+            color: var(--text-main);
+        }
+        .menu-item-price {
+            font-family: var(--font-body);
+            color: var(--accent-gold);
+            font-weight: 600;
+            font-size: 1.1rem;
+        }
+        .menu-item-desc {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header / Navigation -->
+    <header class="scrolled">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">The Franklin <span>Café</span></a>
+            
+            <button class="mobile-menu-btn"><i class="fas fa-bars"></i></button>
+            
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html" class="active">Menu</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="reservation.html" class="btn btn-primary" style="color: var(--bg-dark);">Reserve</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main>
+        <!-- Page Header -->
+        <section class="page-header">
+            <div class="container fade-up">
+                <h1 class="section-title">Our Menu</h1>
+                <p class="section-subtitle">A Culinary Journey of Coastal & Southern Flavors</p>
+            </div>
+        </section>
+
+        <section class="section-padding">
+            <div class="container">
+                <!-- Menu Navigation Tabs -->
+                <div class="menu-nav fade-up">
+                    <button class="menu-tab active" data-target="breakfast">Breakfast</button>
+                    <button class="menu-tab" data-target="mains">Signatures & Mains</button>
+                    <button class="menu-tab" data-target="desserts">Desserts & Drinks</button>
+                </div>
+
+                <!-- Menu Content -->
+                <div class="menu-content fade-up">
+                    
+                    <!-- Breakfast Section -->
+                    <div id="breakfast" class="menu-section active">
+                        <div class="menu-items">
+                            <div class="menu-item">
+                                <div class="menu-item-header">
+                                    <h4 class="menu-item-title">Eggs Benedict</h4>
+                                    <span class="menu-item-price">$16.00</span>
+                                </div>
+                                <p class="menu-item-desc">Poached eggs, Canadian bacon on English muffins with hollandaise sauce.</p>
+                            </div>
+                            <div class="menu-item">
+                                <div class="menu-item-header">
+                                    <h4 class="menu-item-title">Peppered Andouille Sausage Gravy</h4>
+                                    <span class="menu-item-price">$5.00</span>
+                                </div>
+                                <p class="menu-item-desc">Rich and savory house-made country gravy over fresh biscuits.</p>
+                            </div>
+                            <div class="menu-item">
+                                <div class="menu-item-header">
+                                    <h4 class="menu-item-title">Avocado Toast</h4>
+                                    <span class="menu-item-price">$12.00</span>
+                                </div>
+                                <p class="menu-item-desc">Fresh smashed avocado on artisan sourdough with microgreens.</p>
+                            </div>
+                            <div class="menu-item">
+                                <div class="menu-item-header">
+                                    <h4 class="menu-item-title">Belgian Waffle Bacon Scrambled Eggs and Grits</h4>
+                                    <span class="menu-item-price">$18.00</span>
+                                </div>
+                                <p class="menu-item-desc">A hearty Southern breakfast classic straight from our kitchen.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Mains Section -->
+                    <div id="mains" class="menu-section">
+                        <div class="menu-items">
+                            <div class="menu-item">
+                                <div class="menu-item-header">
+                                    <h4 class="menu-item-title">Southern Fried Oysters</h4>
+                                    <span class="menu-item-price">$22.00</span>
+                                </div>
+                                <p class="menu-item-desc">Gulf oysters breaded in seasoned cornmeal, flash fried, served with remoulade.</p>
+                            </div>
+                            <div class="menu-item">
+                                <div class="menu-item-header">
+                                    <h4 class="menu-item-title">Creole Shrimp</h4>
+                                    <span class="menu-item-price">$26.00</span>
+                                </div>
+                                <p class="menu-item-desc">Plump Gulf shrimp simmered in a rich tomato, pepper, and onion Creole sauce.</p>
+                            </div>
+                            <div class="menu-item">
+                                <div class="menu-item-header">
+                                    <h4 class="menu-item-title">Steak and Eggs</h4>
+                                    <span class="menu-item-price">$32.00</span>
+                                </div>
+                                <p class="menu-item-desc">Premium cut steak seared to perfection, paired with farm-fresh eggs.</p>
+                            </div>
+                            <div class="menu-item">
+                                <div class="menu-item-header">
+                                    <h4 class="menu-item-title">Lamb Shank</h4>
+                                    <span class="menu-item-price">$38.00</span>
+                                </div>
+                                <p class="menu-item-desc">Slow-braised tender lamb shank over creamy mashed potatoes.</p>
+                            </div>
+                            <div class="menu-item">
+                                <div class="menu-item-header">
+                                    <h4 class="menu-item-title">Seared Peppered Ahi</h4>
+                                    <span class="menu-item-price">$28.00</span>
+                                </div>
+                                <p class="menu-item-desc">Sushi-grade Ahi tuna, crusted with cracked peppercorns and seared rare.</p>
+                            </div>
+                            <div class="menu-item">
+                                <div class="menu-item-header">
+                                    <h4 class="menu-item-title">Oysters Raw</h4>
+                                    <span class="menu-item-price">Market Price</span>
+                                </div>
+                                <p class="menu-item-desc">Freshly shucked Apalachicola oysters on the half shell.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Desserts & Drinks -->
+                    <div id="desserts" class="menu-section">
+                        <div class="menu-items">
+                            <div class="menu-item">
+                                <div class="menu-item-header">
+                                    <h4 class="menu-item-title">Salted Caramel Cheesecake</h4>
+                                    <span class="menu-item-price">$12.00</span>
+                                </div>
+                                <p class="menu-item-desc">Creamy New York style cheesecake with a rich caramel drizzle and sea salt.</p>
+                            </div>
+                            <div class="menu-item">
+                                <div class="menu-item-header">
+                                    <h4 class="menu-item-title">Key Lime Pie</h4>
+                                    <span class="menu-item-price">$10.00</span>
+                                </div>
+                                <p class="menu-item-desc">A Florida classic. Tangy and sweet with a graham cracker crust.</p>
+                            </div>
+                            <div class="menu-item">
+                                <div class="menu-item-header">
+                                    <h4 class="menu-item-title">Chocolate Strawberry Mousse Cake</h4>
+                                    <span class="menu-item-price">$14.00</span>
+                                </div>
+                                <p class="menu-item-desc">Layers of dark chocolate mousse and fresh strawberries.</p>
+                            </div>
+                            <div class="menu-item">
+                                <div class="menu-item-header">
+                                    <h4 class="menu-item-title">Hemingway Daiquiri</h4>
+                                    <span class="menu-item-price">$15.00</span>
+                                </div>
+                                <p class="menu-item-desc">White rum, maraschino liqueur, grapefruit juice, and fresh lime.</p>
+                            </div>
+                            <div class="menu-item">
+                                <div class="menu-item-header">
+                                    <h4 class="menu-item-title">Bloody Mary</h4>
+                                    <span class="menu-item-price">$14.00</span>
+                                </div>
+                                <p class="menu-item-desc">Our signature spicy tomato blend with premium vodka and epic garnishes.</p>
+                            </div>
+                            <div class="menu-item">
+                                <div class="menu-item-header">
+                                    <h4 class="menu-item-title">Espresso Martini</h4>
+                                    <span class="menu-item-price">$16.00</span>
+                                </div>
+                                <p class="menu-item-desc">Fresh espresso shaken with vodka and coffee liqueur.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Floating WhatsApp -->
+    <a href="https://wa.me/18502702150?text=Hi!%20I'd%20like%20to%20reserve%20a%20table%20at%20The%20Franklin%20Café.%20Please%20assist%20me." target="_blank" class="whatsapp-float">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>The Franklin Café</h4>
+                    <p>Upscale casual dining with a southern flare in the heart of Apalachicola, at the historic Gibson Inn.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <!-- Other footer cols simplified for brevity -->
+            </div>
+            <div class="footer-bottom">
+                &copy; 2026 The Franklin Café. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+    <script>
+        // Menu Tab Switching Logic
+        const tabs = document.querySelectorAll('.menu-tab');
+        const sections = document.querySelectorAll('.menu-section');
+
+        tabs.forEach(tab => {
+            tab.addEventListener('click', () => {
+                // Remove active class from all tabs and sections
+                tabs.forEach(t => t.classList.remove('active'));
+                sections.forEach(s => s.classList.remove('active'));
+
+                // Add active class to clicked tab
+                tab.classList.add('active');
+
+                // Show corresponding section
+                const targetId = tab.getAttribute('data-target');
+                document.getElementById(targetId).classList.add('active');
+            });
+        });
+    </script>
+</body>
+</html>

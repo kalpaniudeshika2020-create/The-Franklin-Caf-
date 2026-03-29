@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | The Franklin Café</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+        }
+        .contact-info {
+            background: var(--bg-card);
+            padding: 3rem;
+            border-radius: 8px;
+            border: 1px solid rgba(255,255,255,0.05);
+        }
+        .contact-info h3 {
+            font-size: 1.8rem;
+            margin-bottom: 2rem;
+            color: var(--accent-gold);
+        }
+        .info-item {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 1.5rem;
+        }
+        .info-item i {
+            color: var(--accent-gold);
+            font-size: 1.2rem;
+            margin-right: 1.5rem;
+            margin-top: 0.2rem;
+            width: 20px;
+        }
+        .map-container {
+            border-radius: 8px;
+            overflow: hidden;
+            border: 1px solid rgba(255,255,255,0.05);
+            height: 100%;
+            min-height: 400px;
+        }
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+        label {
+            display: block;
+            margin-bottom: 0.5rem;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+        input, textarea {
+            width: 100%;
+            padding: 0.8rem 1rem;
+            background: rgba(0,0,0,0.3);
+            border: 1px solid rgba(255,255,255,0.1);
+            border-radius: 4px;
+            color: var(--text-main);
+            font-family: var(--font-body);
+            transition: var(--transition);
+        }
+        input:focus, textarea:focus {
+            outline: none;
+            border-color: var(--accent-gold);
+            background: rgba(0,0,0,0.5);
+        }
+        textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        @media (max-width: 992px) {
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="scrolled">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">The Franklin <span>Café</span></a>
+            <button class="mobile-menu-btn"><i class="fas fa-bars"></i></button>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+                <li><a href="reservation.html" class="btn btn-primary" style="color: var(--bg-dark);">Reserve</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container fade-up">
+                <h1 class="section-title">Get in Touch</h1>
+                <p class="section-subtitle">We would love to hear from you</p>
+            </div>
+        </section>
+
+        <section class="section-padding">
+            <div class="container contact-grid fade-up">
+                
+                <!-- Contact Info & Form -->
+                <div>
+                    <div class="contact-info">
+                        <h3>Contact Information</h3>
+                        <div class="info-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <strong>Address</strong>
+                                <p class="text-muted">The Gibson Inn, 51 Ave C<br>Apalachicola, FL 32320</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <strong>Phone / WhatsApp</strong>
+                                <p class="text-muted"><a href="tel:+18502702150" style="color: inherit;">+1 850-270-2150</a></p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <strong>Email</strong>
+                                <p class="text-muted"><a href="mailto:info@gibsoninn.com" style="color: inherit;">info@gibsoninn.com</a></p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <strong>Opening Hours</strong>
+                                <p class="text-muted">Monday - Sunday<br>Open - 9:00 PM</p>
+                            </div>
+                        </div>
+
+                        <div class="social-links" style="margin-top: 2rem;">
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-tiktok"></i></a>
+                        </div>
+                    </div>
+
+                    <div style="margin-top: 3rem;">
+                        <h3 class="section-title" style="font-size: 1.8rem;">Send a Message</h3>
+                        <form onsubmit="event.preventDefault(); alert('Message Sent! Thank you for reaching out.');">
+                            <div class="form-group">
+                                <input type="text" required placeholder="Your Name">
+                            </div>
+                            <div class="form-group">
+                                <input type="email" required placeholder="Your Email">
+                            </div>
+                            <div class="form-group">
+                                <input type="text" required placeholder="Subject">
+                            </div>
+                            <div class="form-group">
+                                <textarea required placeholder="Your Message..."></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-outline" style="width: 100%;">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Embedded Map -->
+                <div class="map-container fade-up">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3448.9803140598835!2d-84.9829!3d29.7262!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x88eb7e9c5f8e6c43%3A0x6b4a5332f1721510!2sThe%20Gibson%20Inn!5e0!3m2!1sen!2sus!4v1690000000000!5m2!1sen!2sus" width="100%" height="100%" style="border:0; filter: grayscale(100%) invert(92%) contrast(83%);" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <a href="https://wa.me/18502702150?text=Hi!%20I'd%20like%20to%20reserve%20a%20table%20at%20The%20Franklin%20Café.%20Please%20assist%20me." target="_blank" class="whatsapp-float">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <footer>
+        <div class="container text-center">
+            <div class="footer-bottom" style="border-top: none; padding-top: 0;">
+                &copy; 2026 The Franklin Café. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>

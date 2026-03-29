@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Franklin Café | Upscale Casual Dining Apalachicola</title>
+    <meta name="description" content="Upscale casual dining with a southern flare in the heart of Apalachicola at the historic Gibson Inn.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header / Navigation -->
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo">The Franklin <span>Café</span></a>
+            
+            <button class="mobile-menu-btn"><i class="fas fa-bars"></i></button>
+            
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="reservation.html" class="btn btn-primary" style="color: var(--bg-dark);">Reserve</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" style="background-image: linear-gradient(to right, rgba(13, 13, 13, 0.9) 0%, rgba(13, 13, 13, 0.4) 100%), url('images/hero_bg.png');">
+            <div class="container hero-content fade-up">
+                <span class="hero-subtitle">The Gibson Inn</span>
+                <h1 class="hero-title">Upscale Casual Dining<br>with a Southern Flare</h1>
+                <p class="hero-description">Experience the rich, timeless flavors of the coast in the heart of Apalachicola.</p>
+                <div class="hero-buttons">
+                    <a href="menu.html" class="btn btn-outline">View Our Menu</a>
+                    <a href="reservation.html" class="btn btn-primary">Reserve a Table</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Our Story / Welcome -->
+        <section class="section-padding about-preview">
+            <div class="container about-grid">
+                <div class="about-text fade-up">
+                    <span class="section-subtitle">Welcome to The Franklin</span>
+                    <h2 class="section-title">A Historic Dining Experience</h2>
+                    <p>Located within the iconic Gibson Inn, The Franklin Café offers a lively neighborhood vibe setting the stage for elevated coastal cuisine and hand-crafted cocktails.</p>
+                    <p>Whether you're joining us for our famous Southern Fried Oysters, a handcrafted Hemingway Daiquiri, or a romantic evening, our warm ambiance and impeccable service await.</p>
+                    <br>
+                    <a href="about.html" class="btn btn-outline">Read Our Story</a>
+                </div>
+                <div class="about-image fade-up">
+                    <img src="images/home_custom.webp" alt="The Franklin Cafe Interior">
+                </div>
+            </div>
+        </section>
+
+        <!-- Signature Dishes -->
+        <section class="section-padding bg-alt signature-dishes">
+            <div class="container">
+                <div class="text-center fade-up" style="margin-bottom: 4rem;">
+                    <span class="section-subtitle">Chef's Recommendations</span>
+                    <h2 class="section-title">Signature Dishes</h2>
+                    <p class="text-muted">A glimpse into our most beloved coastal creations.</p>
+                </div>
+
+                <div class="dishes-grid">
+                    <!-- Dish 1 -->
+                    <div class="dish-card fade-up">
+                        <div class="dish-image">
+                            <img src="images/dish_oysters.png" alt="Southern Fried Oysters">
+                        </div>
+                        <div class="dish-info">
+                            <div class="dish-header">
+                                <h3>Southern Fried Oysters</h3>
+                                <span class="price">$22.00</span>
+                            </div>
+                            <p>Fresh local oysters fried to golden perfection, served with our house remoulade.</p>
+                        </div>
+                    </div>
+
+                    <!-- Dish 2 -->
+                    <div class="dish-card fade-up">
+                        <div class="dish-image">
+                            <img src="images/dish_steak.png" alt="Steak and Eggs">
+                        </div>
+                        <div class="dish-info">
+                            <div class="dish-header">
+                                <h3>Steak and Eggs</h3>
+                                <span class="price">$32.00</span>
+                            </div>
+                            <p>Premium cut steak cooked precisely to your liking, paired with farm-fresh eggs.</p>
+                        </div>
+                    </div>
+
+                    <!-- Dish 3 -->
+                    <div class="dish-card fade-up">
+                        <div class="dish-image">
+                            <img src="images/dish_dessert.png" alt="Salted Caramel Cheesecake">
+                        </div>
+                        <div class="dish-info">
+                            <div class="dish-header">
+                                <h3>Salted Caramel Cheesecake</h3>
+                                <span class="price">$12.00</span>
+                            </div>
+                            <p>Decadent, rich cheesecake drizzled with house-made salted caramel.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="text-center" style="margin-top: 3rem;">
+                    <a href="menu.html" class="btn btn-outline fade-up">Explore Full Menu</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Choose Us -->
+        <section class="section-padding core-values">
+            <div class="container">
+                <div class="text-center fade-up" style="margin-bottom: 4rem;">
+                    <span class="section-subtitle">Our Standard</span>
+                    <h2 class="section-title">Why Dine With Us</h2>
+                </div>
+
+                <div class="values-grid">
+                    <div class="value-card fade-up">
+                        <div class="icon-wrap"><i class="fas fa-leaf"></i></div>
+                        <h3>Fresh Ingredients</h3>
+                        <p>We source local, fresh shrimp, pompano, and oysters daily.</p>
+                    </div>
+                    <div class="value-card fade-up">
+                        <div class="icon-wrap"><i class="fas fa-cocktail"></i></div>
+                        <h3>Great Cocktails</h3>
+                        <p>Artisan drinks crafted perfectly at the historic Parlor Bar.</p>
+                    </div>
+                    <div class="value-card fade-up">
+                        <div class="icon-wrap"><i class="fas fa-chair"></i></div>
+                        <h3>Cozy Ambiance</h3>
+                        <p>Upscale casual seating with beautiful outdoor patio options.</p>
+                    </div>
+                    <div class="value-card fade-up">
+                        <div class="icon-wrap"><i class="fas fa-award"></i></div>
+                        <h3>Impeccable Service</h3>
+                        <p>Friendly, attentive staff dedicated to your dining experience.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section class="section-padding bg-alt testimonials">
+            <div class="container">
+                <div class="text-center fade-up" style="margin-bottom: 4rem;">
+                    <span class="section-subtitle">Guest Reviews</span>
+                    <h2 class="section-title">What Our Patrons Say</h2>
+                </div>
+
+                <div class="testimonials-grid fade-up">
+                    <div class="testimonial-card">
+                        <div class="stars">
+                            <i class="fas fa-star text-gold"></i><i class="fas fa-star text-gold"></i><i class="fas fa-star text-gold"></i><i class="fas fa-star text-gold"></i><i class="fas fa-star text-gold"></i>
+                        </div>
+                        <p class="quote">"Best fried oysters my partner ever ate in his life! Wedge salad was terrific... service was friendly and impeccable..very professional!"</p>
+                        <h4 class="author">- Lea Tenzer</h4>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="stars">
+                            <i class="fas fa-star text-gold"></i><i class="fas fa-star text-gold"></i><i class="fas fa-star text-gold"></i><i class="fas fa-star text-gold"></i><i class="fas fa-star text-gold"></i>
+                        </div>
+                        <p class="quote">"The food was outstanding and the bar service from Heaven was perfect. I highly recommend the shrimp and grits along with the fresh pompano!"</p>
+                        <h4 class="author">- David Thomas</h4>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="stars">
+                            <i class="fas fa-star text-gold"></i><i class="fas fa-star text-gold"></i><i class="fas fa-star text-gold"></i><i class="fas fa-star text-gold"></i><i class="fas fa-star text-gold"></i>
+                        </div>
+                        <p class="quote">"The food was also very good. Raw oysters were great along with the ceviche oysters. Also, I highly recommend the grits."</p>
+                        <h4 class="author">- Jonathan</h4>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Floating WhatsApp -->
+    <a href="https://wa.me/18502702150?text=Hi!%20I'd%20like%20to%20reserve%20a%20table%20at%20The%20Franklin%20Café.%20Please%20assist%20me." target="_blank" class="whatsapp-float">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>The Franklin Café</h4>
+                    <p>Upscale casual dining with a southern flare in the heart of Apalachicola, at the historic Gibson Inn.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="reservation.html">Reservations</a></li>
+                        <li><a href="about.html">Our Story</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Contact Us</h4>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt" style="color:var(--accent-gold); margin-right:8px;"></i> 51 Ave C, Apalachicola, FL 32320</li>
+                        <li><i class="fas fa-phone" style="color:var(--accent-gold); margin-right:8px;"></i> (850) 270-2150</li>
+                        <li><i class="fas fa-envelope" style="color:var(--accent-gold); margin-right:8px;"></i> info@gibsoninn.com</li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Hours</h4>
+                    <ul>
+                        <li>Mon - Sun: Open - 9:00 PM</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                &copy; 2026 The Franklin Café. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
